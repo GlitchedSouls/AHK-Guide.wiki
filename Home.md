@@ -1,4 +1,4 @@
-# AHK-Guide
+# AHK Guide
 
 Welcome to a small guide, written to answer some frequently asked questions about using Auto Hotkey (AHK) to automate mundane tasks in games.
 
