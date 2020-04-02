@@ -2,7 +2,7 @@
 
 Welcome to a small guide, written to answer some frequently asked questions about using Auto Hotkey (AHK) to automate mundane tasks in games.
 
- This guide will expect you to have 3 things:
+## Prerequisites 
 
 1. Auto Hotkey: [https://www.autohotkey.com](https://www.autohotkey.com/)
 2. An understanding of the Auto Hotkey Tutorial: [https://www.autohotkey.com/docs/Tutorial.htm](https://www.autohotkey.com/docs/Tutorial.htm)
