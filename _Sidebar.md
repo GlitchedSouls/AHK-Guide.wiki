@@ -1,3 +1,3 @@
 ## Table of Contents
-**test**
+**[AHK-Guide](https://github.com/GlitchedSouls/AHK-Guide/wiki)**
   * [[test]]
