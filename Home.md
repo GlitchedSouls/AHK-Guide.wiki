@@ -10,7 +10,7 @@ Welcome to a small guide, written to answer some frequently asked questions abou
     * [SciTE4AutoHotkey](http://fincs.ahk4.net/scite4ahk/)
     * [Notepad++](https://notepad-plus-plus.org/downloads/)
     * etc...
-4. Your choice of game.
+4. Game account.
 
 ## Trial and Error
 Trial and Error is a very common and effective way of learning. Instead of asking for help on every little thing, sometimes spending some time alone (sometimes hours or days) and trying to get something to work will help you learn faster.
