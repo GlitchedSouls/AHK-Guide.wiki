@@ -1,3 +1,3 @@
 # Table of Contents
-* **Words of advice**
-  * [[FAQ]]
+* **Test1**
+  * [[test]]
