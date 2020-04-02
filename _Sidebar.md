@@ -6,7 +6,7 @@
   * [[Random]]
   * [[PixelSearch]]
   * [[ImageSearch]]
-  * [[test]]
+  * [[Sleep]]
   * [[test]]
   * [[test]]
   * [[test]]
