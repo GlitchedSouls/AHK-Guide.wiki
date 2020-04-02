@@ -9,6 +9,7 @@ Welcome to a small guide, written to answer some frequently asked questions abou
 3. Text editing program:
     * [SciTE4AutoHotkey](http://fincs.ahk4.net/scite4ahk/)
     * [Notepad++](https://notepad-plus-plus.org/downloads/)
+    * [Visual Studio Code](https://code.visualstudio.com/Download)
     * etc...
 4. Game account.
 
