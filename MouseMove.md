@@ -10,6 +10,8 @@ To move your mouse to the top left corner of the active window / client / screen
 
 `MouseMove, 200, 200`
 
+
+
 ## Moving the mouse right, 50 pixels from my original starting position.
 
 You can do this two ways:
@@ -21,6 +23,8 @@ You can do this two ways:
 2.  Finding the original coordinates, such as x = 200, y = 200 and adding 50 to the x value.
 
     `MouseMove, 250, 200`
+
+
 
 ## Moving to a specific x, y coordinate instantly, or extremely slowly.
 
@@ -35,6 +39,8 @@ To move your mouse to the coordinates x = 200, y = 200 extremely slow.
 `MouseMove, 200, 200, 100`
 
 For more information on MouseMove, please visit the Auto Hotkey documentation: [MouseMove](https://www.autohotkey.com/docs/commands/MouseMove.htm)
+
+
 
 ### Test yourself.
 
