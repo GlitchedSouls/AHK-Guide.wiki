@@ -14,7 +14,7 @@ To move your mouse to the top left corner of the active window / client / screen
 
 You can do this two ways:
 
-1.  Performing a relative movement from the starting position, right 50 pixels.
+1.  Performing a relative movement from the starting position, right 50 pixels (to move left, you would use -50).
 
     `MouseMove, +50, 0, , R`
 
@@ -22,9 +22,7 @@ You can do this two ways:
 
     `MouseMove, 250, 200`
 
-3.  Adding.
-
-    `MouseMove, 250, 200`
+3.  
 
 ## Moving to a specific x, y coordinate instantly, or extremely slowly.
 
