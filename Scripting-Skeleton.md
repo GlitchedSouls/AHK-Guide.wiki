@@ -1,6 +1,6 @@
 # Scripting Skeleton
 
-The scripting skeleton is a base for people to build their scripts upon and it is advised that people use it. At the bottom of this page will be a link to to download it.
+The scripting skeleton is a base for people to build their scripts upon and it is advised that people use it.
 
 ## Directives
 
@@ -9,7 +9,5 @@ Directives allow you to customise Auto Hotkeys behavior, which can make your scr
 ## Scripting Skeleton Code
 
 Please note, that the directives used in this script is inclusive but not an exhaustive list of directives that you can use.
-
-
 
 
