@@ -10,4 +10,6 @@ Directives allow you to customise Auto Hotkeys behavior, which can make your scr
 
 Please note, that the directives used in this script is inclusive but not an exhaustive list of directives that you can use.
 
+### Download Link
 
+[ScriptingSkeleton.ahk](https://github.com/GlitchedSouls/AHK-Guide/blob/master/1%20Script%20Basics/ScriptingSkeleton.ahk)
