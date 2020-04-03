@@ -1,5 +1,3 @@
-# MouseMove
-
 As it says on the tin, MouseMove moves your mouse to the x, y coordinates you set, and can be relative to your starting x, y coordinates. 
 
 `MouseMove, X, Y , Speed, Relative`
