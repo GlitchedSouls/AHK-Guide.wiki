@@ -16,6 +16,6 @@ There are numerous ways to gather x, y coordinates, however I will be keeping th
 
 (With Window Spy) Hover your mouse over something, Hold Ctrl or Shift, click onto the Window Spy program and your mouse position will have been saved. Copy your coordinates from the Mouse Position: information box, remember to use the coordinates that correlate with your chosen CoordMode position. 
 
-The scripting skeleton provided uses Client as the CoordMode, therefore the x, y coordinates are x = 83, y = 387.
-
 ![Coordinate get](https://i.imgur.com/zQUznXe.png)
+
+The scripting skeleton provided uses Client as the CoordMode, therefore the x, y coordinates are x = 83, y = 387.
