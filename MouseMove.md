@@ -22,8 +22,6 @@ You can do this two ways:
 
     `MouseMove, 250, 200`
 
-3.  
-
 ## Moving to a specific x, y coordinate instantly, or extremely slowly.
 
 The Speed parameter, which can be a variable, allows you to set the movement speed of the mouse.
@@ -36,12 +34,16 @@ To move your mouse to the coordinates x = 200, y = 200 extremely slow.
 
 `MouseMove, 200, 200, 100`
 
+For more information on MouseMove, please visit the Auto Hotkey documentation: [MouseMove](https://www.autohotkey.com/docs/commands/MouseMove.htm)
+
 ### Test yourself.
 
 Create a script using the [ScriptingSkeleton.ahk](https://github.com/GlitchedSouls/AHK-Guide/blob/master/1%20Script%20Basics/ScriptingSkeleton.ahk) and do the following with MouseMove:
 
 1. Move to x = 150, y = 340
-2. Move instantly to x = 1000, y = 1000
-3. Move relatively to the left 
+2. Move instantly to x = 500, y = 500
+3. Move relatively to the left 150 pixels, with a speed of 20.
+4. Move relatively to the right, 25 pixels, and up, 140 pixels.
 
-For more information, go to: [MouseMove - AHK Docs](https://www.autohotkey.com/docs/commands/MouseMove.htm)
+If you've done that correctly, once executed, your finishing x, y positions should be:
+x = 375, y= 360
