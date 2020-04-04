@@ -36,10 +36,6 @@ To move your mouse to the coordinates x = 200, y = 200 extremely slow.
 
 `MouseMove, 200, 200, 100`
 
-For more information on MouseMove, please visit the Auto Hotkey documentation: [MouseMove](https://www.autohotkey.com/docs/commands/MouseMove.htm)
-
-
-
 ### Test yourself.
 
 Create a script using the [ScriptingSkeleton.ahk](https://github.com/GlitchedSouls/AHK-Guide/blob/master/1%20Script%20Basics/ScriptingSkeleton.ahk) and do the following with MouseMove:
@@ -51,3 +47,7 @@ Create a script using the [ScriptingSkeleton.ahk](https://github.com/GlitchedSou
 
 If you've done that correctly, once executed, your finishing x, y positions should be:
 x = 375, y= 360
+
+### Further information
+
+[AHK Documentation - MouseMove](https://www.autohotkey.com/docs/commands/MouseMove.htm)
