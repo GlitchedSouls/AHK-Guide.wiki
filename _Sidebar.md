@@ -8,7 +8,7 @@
   * [[Sleep]]
   * [[PixelSearch]]
   * [[ImageSearch]]
-  * [[test]]
+  * [[RandomBezier]]
   * [[test]]
   * [[test]]
   * [[test]]
