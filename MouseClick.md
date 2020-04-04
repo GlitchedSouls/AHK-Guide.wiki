@@ -20,4 +20,6 @@ To move your mouse to the coordinates x= 200, y = 200, click left and hold it do
 
 `MouseClick, Left, 200, 200, , , Down`
 
+### Further information
 
+In the previous [MouseMove Wiki Page](https://github.com/GlitchedSouls/AHK-Guide/wiki/MouseMove) tutorial, it explains how to use the Speed and Relative parameters.
