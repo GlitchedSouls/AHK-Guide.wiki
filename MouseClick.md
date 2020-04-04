@@ -1,24 +1,24 @@
 MouseClick is similar to MouseMove, with the addition of clicking the mouse after moving to the destination x, y coordinates.
 
-`MouseClick, WhichButton, X, Y, ClickCount, Speed, DownOrUp, Relative`
+> MouseClick, WhichButton, X, Y, ClickCount, Speed, DownOrUp, Relative
 
 ## Moving to a specific x, y coordinate and click.
 
 To move your mouse to the coordinates x= 200, y = 200 and click the left mouse button, do:
 
-`MouseClick, Left, 200, 200`
+> MouseClick, Left, 200, 200
 
 ## Moving to a specific x, y and click multiple times.
 
 To move your mouse to the coordinates x= 200, y = 200 and click the left mouse button twice, do:
 
-`MouseClick, Left, 200, 200, 2`
+> MouseClick, Left, 200, 200, 2
 
 ## Moving to a specific x, y and hold down the left mouse button.
 
 To move your mouse to the coordinates x= 200, y = 200, click left and hold it down, do:
 
-`MouseClick, Left, 200, 200, , , Down`
+> MouseClick, Left, 200, 200, , , Down
 
 ### Further information
 
