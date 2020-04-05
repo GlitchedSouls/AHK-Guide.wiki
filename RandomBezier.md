@@ -1,6 +1,8 @@
 RandomBezier is a function that moves the mouse from the starting x, y to the destination x, y along a Bezier path.
 
-> RandomBezier(X1, Y1, X2, Y2, "Tq RO RD OTq OBq OLq ORq Pq")
+```
+RandomBezier(X1, Y1, X2, Y2, "Tq RO RD OTq OBq OLq ORq Pq")
+```
 
 ## Using RandomBezier in your script.
 
@@ -13,23 +15,31 @@ The RandomBezier() function is not apart of the normal installation, to use it i
 
 To move your mouse to the coordinates x= 200, y = 200, do:
 
-> RandomBezier(0, 0, 200, 200, "RO")
+```
+RandomBezier(0, 0, 200, 200, "RO")
+```
 
 ## Moving to a specific x, y coordinate from your current mouse position, and changing the default time it takes to complete the mouse movement.
 
 To change the default time it takes to complete the mouse movement, do:
 
 1. Specify the time directly.
-> RandomBezier(0, 0, 200, 200, "T1000 RO")
+```
+RandomBezier(0, 0, 200, 200, "T1000 RO")
+```
 
 2. Using a variable.
-> RandomBezier(0, 0, 200, 200, "T"BezierTime "RO")
+```
+RandomBezier(0, 0, 200, 200, "T"BezierTime "RO")
+```
 
 ## Moving to a specific x, y coordinate and changing the default size of the bezier curve.
 
 To change the offset size (in pixels), do:
 
-> RandomBezier(0, 0, 200, 200, "T"BezierTime "RO OT15 OB15 OL15 OR15")
+```
+ RandomBezier(0, 0, 200, 200, "T"BezierTime "RO OT15 OB15 OL15 OR15")
+```
 
 * _OTq means offset top, which is the limit of how much higher the mouse could randomly move in pixels than the highest of the 2 given coordinates, Default is OT100_
 * _OBq means offset bottom, which is the limit of how much lower the mouse could randomly move in pixels than the lowest of the 2 given coordinates, Default is OB100_
@@ -40,7 +50,9 @@ To change the offset size (in pixels), do:
 
 To change the amount of curves used in the Bezier path, do:
 
-> RandomBezier(0, 0, 200, 200, "T"BezierTime "RO OT15 OB15 OL15 OR15 P2-5")
+```
+RandomBezier(0, 0, 200, 200, "T"BezierTime "RO OT15 OB15 OL15 OR15 P2-5")
+```
 
 _If omitted, the amount of points will default to 2-5. Anything below 2 will default the minimum to 2, and anything above 19 will default the maximum to 19._
 
