@@ -2,4 +2,4 @@
 
 ### Further information
 
-[AHK Documentation - Functions](https://www.autohotkey.com/docs/Functions.htm)
+[AHK Documentation - PixelSearch](https://www.autohotkey.com/docs/PixelSearch.htm)
