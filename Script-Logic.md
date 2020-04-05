@@ -41,10 +41,10 @@ Before I show you how to do it, why not try it and have a go.
 F1::
 	Loop {
 	PixelSearch, PX, PY, 500, 500, 650, 650, 0xFF0000, 5, RGB Fast
-		if (!ErrorLevel) {
+		if (!ErrorLevel) { ; No Error - Colour has been found.
 			MouseClick, Left, 200, 200
 		}
-		else if (ErrorLevel) {
+		else if (ErrorLevel) { ; Error - Colour has not been found.
 			Sleep 1000
 		}
 	}
