@@ -2,7 +2,6 @@
 **[AHK-Guide](https://github.com/GlitchedSouls/AHK-Guide/wiki)**
   * [[Scripting Skeleton]]
   * [[Window Spy]]
-  * [[Script Logic]]
   * [[MouseMove]]
   * [[MouseClick]]
   * [[Random]]
@@ -12,3 +11,4 @@
   * [[RandomBezier]]
   * [[Script Debugging]]
   * [[Functions]]
+  * [[Script Logic]]
