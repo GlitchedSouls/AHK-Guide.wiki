@@ -10,5 +10,5 @@
   * [[ImageSearch]]
   * [[RandomBezier]]
   * [[Script Debugging]]
-  * [[test]]
+  * [[Functions]]
   * [[test]]
