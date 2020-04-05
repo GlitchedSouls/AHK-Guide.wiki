@@ -4,31 +4,29 @@ The multiple ways to use debugging:
 
 ## Msgbox
 
-> F1::
-
-> Msgbox, You have pressed the F1 key.
-
-> return
+```
+F1::
+Msgbox, You have pressed the F1 key.
+return
+```
 
 ## ToolTip
 
-> F1::
-
-> ToolTip
-
-> ToolTip, You have pressed the F1 key.
-
-> return
+```
+F1::
+ToolTip
+ToolTip, You have pressed the F1 key.
+return
+```
 
 ## TrayTip
 
-> F1::
-
-> TrayTip
-
-> TrayTip, Script Debugging, You have pressed the F1 key, 3 ; TrayTip lasts for 3 seconds.
-
-> return
+```
+F1::
+TrayTip
+TrayTip, Script Debugging, You have pressed the F1 key, 3 ; TrayTip lasts for 3 seconds.
+return
+```
 
 ### Further information
 
