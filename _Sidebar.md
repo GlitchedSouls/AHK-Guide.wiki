@@ -9,6 +9,6 @@
   * [[PixelSearch]]
   * [[ImageSearch]]
   * [[RandomBezier]]
-  * [[test]]
+  * [[Script Debugging]]
   * [[test]]
   * [[test]]
