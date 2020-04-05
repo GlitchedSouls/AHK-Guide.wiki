@@ -12,6 +12,27 @@ Directives allow you to customise Auto Hotkeys behavior, which can make your scr
 
 Please note, that the directives used in this script is inclusive but not an exhaustive list of directives that you can use.
 
-### Download Link
+```
+; Scripting Skeleton
+; Check out the AHK-Guide: https://github.com/GlitchedSouls/AHK-Guide
+; Check out the AHK Docs: https://www.autohotkey.com/docs/AutoHotkey.htm
 
-[ScriptingSkeleton.ahk](https://github.com/GlitchedSouls/AHK-Guide/blob/master/1%20Script%20Basics/ScriptingSkeleton.ahk)
+; AHK Directives
+CoordMode, Mouse, Client 
+CoordMode, Pixel, Client
+#SingleInstance, Force
+#Warn
+SendMode Input
+
+; Script Specific Global Variables
+
+; OSRS Functions
+return 
+
+F1::
+	; Your script.
+return
+
+F11::Reload
+F12::ExitApp
+```
