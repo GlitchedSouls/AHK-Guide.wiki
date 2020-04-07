@@ -1,6 +1,6 @@
 Functions are great for keeping your code clean and keeping repetitive tasks inside a function that you can call at anytime.
 
-## Using Functions.
+## Keeping your code clean.
 
 Let's look at the following script:
 
