@@ -48,6 +48,7 @@ F1::
 		Count ++
 	}
 	Msgbox, You have counted %Count% times so far.
+	MouseMove, Orig_X, Orig_Y
 	return
 
 F11::Reload
@@ -81,6 +82,7 @@ F1::
 		}
 		Msgbox, You have counted %Count% times so far.
 	}
+	MouseMove, Orig_X, Orig_Y
 	return
 
 F11::Reload
