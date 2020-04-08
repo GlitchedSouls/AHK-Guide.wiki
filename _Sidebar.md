@@ -6,6 +6,7 @@
   * [[MouseClick]]
   * [[Random]]
   * [[Sleep]]
+  * [[Loops]]
   * [[PixelSearch]]
   * [[ImageSearch]]
   * [[RandomBezier]]
