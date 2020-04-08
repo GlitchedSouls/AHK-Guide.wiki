@@ -1,9 +1,17 @@
 # AHK Guide
 
 Welcome to a small guide, written to answer some frequently asked questions about using Auto Hotkey (AHK) to automate mundane tasks in games.  
+
+**Contributors:**
+
 ![GlitchedSoul](https://img.shields.io/badge/Contributor-GlitchedSoul%235555-7289DA?style=flat-square&logo=Discord)
 ![Gen10](https://img.shields.io/badge/Contributor-Gen10%236227-7289DA?style=flat-square&logo=Discord)  
 
+## I don't want to learn how to script, just give me the OSRS scripts.
+
+[Download Link - 150 + Money Making OSRS Scripts](https://www.youtube.com/watch?v=oHg5SJYRHA0)
+
+Password is: UP:Y0U:G1V3:G0NN4:N3V3R
 
 ## Prerequisites 
 
