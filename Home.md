@@ -1,7 +1,7 @@
 # AHK Guide
 
 Welcome to a small guide, written to answer some frequently asked questions about using Auto Hotkey (AHK) to automate mundane tasks in games.  
-![GlitchedSoul](https://img.shields.io/badge/Contributor-GlitchedSoul%235555-7289DA?style=flat-square&logo=Discord)  
+![GlitchedSoul](https://img.shields.io/badge/Contributor-GlitchedSoul%235555-7289DA?style=flat-square&logo=Discord)
 ![Gen10](https://img.shields.io/badge/Contributor-Gen10%236227-7289DA?style=flat-square&logo=Discord)  
 
 
