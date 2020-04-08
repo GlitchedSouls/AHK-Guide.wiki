@@ -11,7 +11,7 @@ Welcome to a small guide, written to answer some frequently asked questions abou
 
 [Download Link - 150 + Money Making OSRS Scripts](https://www.youtube.com/watch?v=oHg5SJYRHA0)
 
-Password is: UP:Y0U:G1V3:G0NN4:N3V3R
+Password is: UPY0UG1V3G0NN4N3V3R
 
 ## Prerequisites 
 
