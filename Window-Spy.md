@@ -10,11 +10,11 @@ Window Spy can be opened by:
 
 2. Search for the program in the windows search folder.
 
-## Gathering x, y coordinates.
+## Retrieveing x, y coordinates and colour hex value.
 
-There are numerous ways to gather x, y coordinates, however I will be keeping this simple:
+There are numerous ways to gather x, y coordinates and the colour hex value, however I will be keeping this simple:
 
-(With Window Spy) Hover your mouse over something, Hold Ctrl or Shift, click onto the Window Spy program and your mouse position will have been saved. Copy your coordinates from the Mouse Position: information box, remember to use the coordinates that correlate with your chosen CoordMode position. 
+Hover your mouse over something, Hold Ctrl or Shift, click onto the Window Spy program and your mouse position and colour hex value will have been saved. 
 
 ![Coordinate get](https://i.imgur.com/zQUznXe.png)
 
