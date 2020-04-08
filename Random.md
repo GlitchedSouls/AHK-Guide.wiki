@@ -12,6 +12,15 @@ To generate a random number between a 1 and 10, do:
 Random, RandomNumber, 1, 10
 ```
 
+To generate a random coordinate inside an area, do:
+
+```
+Random, x, 100, 200 ; lowest x coordinate, highest x coordinate
+Random, y, 100, 200 ; lowest y coordinate, highest y coordinate
+```
+
+_If you don't know how to find out the coordinates that you need, stop skipping ahead, and start at the beginning._
+
 ### Further information
 
 [AHK Documentation - Random](https://www.autohotkey.com/docs/commands/Random.htm)
