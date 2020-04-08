@@ -43,6 +43,11 @@ If you were to run the script above, you will most likely get a MsgBox popup sta
 If you do have the red hex colour "0xFF0000" inside the PixelSearch area, a MsgBox will popup stating:
 1. "_The colour 0xFF0000 has been found at x = (xcoord), y = (ycoord)._"
 
+
+## What's ErrorLevel?
+
+ErroLevel is able to throw an exception if there was a problem while searching, in a nutshell, it allows you to perform actions if or if not the colour has been found.
+
 ## I don't want to search top left to bottom right, can I change that?
 
 Yes, all you have to do is swap the X1, Y1, with X2, Y2, and you will search bottom right to top left, the code would look like this:
@@ -51,17 +56,9 @@ Yes, all you have to do is swap the X1, Y1, with X2, Y2, and you will search bot
 PixelSearch, OutputVarX, OutputVarY, X2, Y2, X1, Y1, ColorID , Variation, Mode
 ```
 
-## What's ErrorLevel?
-
-ErroLevel is able to throw an exception if there was a problem while searching, in a nutshell, it allows you to perform actions if or if not the colour has been found.
-
 ## PixelSearch has found the colour, now what?
 
 Well, that depends on what you want to do. If you're wanting to click or move to the found pixel, OutputVarX and OutputVarY are the x, y coordinates where the colour has been found.
-
-
-
-
 
 ### Further information
 
