@@ -13,7 +13,7 @@ If X1 = 100, Y1 = 100, X2 = 200, Y2 = 200, then you are searching for a colour y
 
 ## Retrieving the ColourID.
 
-Remember the handy Window Spy 
+Take a look at the [Window Spy Wiki Guide](https://github.com/GlitchedSouls/AHK-Guide/wiki/Window-Spy). it shows you how to retrieve the ColourID.
 
 ### Further information
 
