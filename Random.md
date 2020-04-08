@@ -19,7 +19,7 @@ Random, x, 100, 200 ; lowest x coordinate, highest x coordinate
 Random, y, 100, 200 ; lowest y coordinate, highest y coordinate
 ```
 
-_If you don't know how to find out the coordinates that you need, stop skipping ahead, and start at the beginning._
+_If you don't know how to find out the coordinates that you need, read the_ [Window Spy Wiki](https://github.com/GlitchedSouls/AHK-Guide/wiki/Window-Spy).
 
 ### Further information
 
