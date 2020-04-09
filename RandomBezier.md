@@ -30,8 +30,11 @@ RandomBezier(0, 0, 200, 200, "T1000 RO")
 
 2. Using a variable.
 ```
+BezierTime = 1000
 RandomBezier(0, 0, 200, 200, "T"BezierTime "RO")
 ```
+
+Note: Example 1 and 2 take the same amount of time.
 
 ## Moving to a specific x, y coordinate and changing the default size of the bezier curve.
 
