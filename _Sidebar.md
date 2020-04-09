@@ -1,11 +1,12 @@
 ## Table of Contents
 **[AHK-Guide](https://github.com/GlitchedSouls/AHK-Guide/wiki)**
     
-### The Basics
+### Basic
   * [[Scripting Skeleton]]
   * [[Window Spy]]
   * [[Script Logic]]
   * [[Scripting TLC]]
+### Intermediate
   * [[Functions]]
 ### Mouse related
   * [[MouseMove]]
