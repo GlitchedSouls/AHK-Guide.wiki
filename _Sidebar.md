@@ -6,6 +6,7 @@
   * [[Window Spy]]
   * [[Script Logic]]
   * [[Scripting TLC]]
+  * [[Functions]]
 ### Mouse related
   * [[MouseMove]]
   * [[MouseClick]]
@@ -15,7 +16,8 @@
   * [[ImageSearch]]
 ### Somethings wrong
   * [[Script Debugging]]
+### Randomisation & Sleeping on the job
   * [[Random]]
   * [[Sleep]]
+### Rollercoaster
   * [[Loops]]
-  * [[Functions]]
