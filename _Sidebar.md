@@ -6,13 +6,16 @@
   * [[Window Spy]]
   * [[Script Logic]]
   * [[Scripting TLC]]
+### Mouse related
   * [[MouseMove]]
   * [[MouseClick]]
+  * [[RandomBezier]]
+### Finding things
+  * [[PixelSearch]]
+  * [[ImageSearch]]
+### Somethings wrong
+  * [[Script Debugging]]
   * [[Random]]
   * [[Sleep]]
   * [[Loops]]
-  * [[PixelSearch]]
-  * [[ImageSearch]]
-  * [[RandomBezier]]
-  * [[Script Debugging]]
   * [[Functions]]
