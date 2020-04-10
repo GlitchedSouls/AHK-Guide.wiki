@@ -2,7 +2,96 @@ You code needs to be readable, and if it's not, the chances of someone helping y
 
 ## Indentation
 
+Indentation is important, and it's important to different people for different reasons. For me, I indent code when enclosed into an if statement, or loop etc... and I stick to these code formatting processes in order to keep my script readable.
+
+For an example, I will be posting part of the RandomBezier.ahk code made by MasterFocus.
+
+Without indentation:
+```
+If ( RO )
+X0 += XM, Y0 += YM
+If ( RD )
+Xf += XM, Yf += YM
+If ( X0 < Xf )
+sX := X0-OfL, bX := Xf+OfR
+else
+sX := Xf-OfL, bX := X0+OfR
+If ( Y0 < Yf )
+sY := Y0-OfT, bY := Yf+OfB
+Else
+sY := Yf-OfT, bY := Y0+OfB
+Loop, % (--N)-1 {
+Random, X%A_Index%, %sX%, %bX%
+Random, Y%A_Index%, %sY%, %bY%
+}
+X%N% := Xf, Y%N% := Yf, E := ( I := A_TickCount ) + Time
+While ( A_TickCount < E ) {
+U := 1 - (T := (A_TickCount-I)/Time)
+Loop, % N + 1 + (X := Y := 0) {
+Loop, % Idx := A_Index - (F1 := F2 := F3 := 1)
+F2 *= A_Index, F1 *= A_Index
+Loop, % D := N-Idx
+F3 *= A_Index, F1 *= A_Index+Idx
+M:=(F1/(F2*F3))*((T+0.000001)**Idx)*((U-0.000001)**D), X+=M*X%Idx%, Y+=M*Y%Idx%
+}
+MouseMove, %X%, %Y%, 0
+Sleep, 1
+}
+```
+
+With indentation:
+```
+If ( RO )
+    X0 += XM, Y0 += YM
+If ( RD )
+    Xf += XM, Yf += YM
+If ( X0 < Xf )
+    sX := X0-OfL, bX := Xf+OfR
+Else
+    sX := Xf-OfL, bX := X0+OfR
+If ( Y0 < Yf )
+    sY := Y0-OfT, bY := Yf+OfB
+Else
+    sY := Yf-OfT, bY := Y0+OfB
+Loop, % (--N)-1 {
+    Random, X%A_Index%, %sX%, %bX%
+    Random, Y%A_Index%, %sY%, %bY%
+}
+X%N% := Xf, Y%N% := Yf, E := ( I := A_TickCount ) + Time
+While ( A_TickCount < E ) {
+    U := 1 - (T := (A_TickCount-I)/Time)
+    Loop, % N + 1 + (X := Y := 0) {
+        Loop, % Idx := A_Index - (F1 := F2 := F3 := 1)
+            F2 *= A_Index, F1 *= A_Index
+        Loop, % D := N-Idx
+            F3 *= A_Index, F1 *= A_Index+Idx
+        M:=(F1/(F2*F3))*((T+0.000001)**Idx)*((U-0.000001)**D), X+=M*X%Idx%, Y+=M*Y%Idx%
+    }
+    MouseMove, %X%, %Y%, 0
+    Sleep, 1
+}
+```
+
+So you can see, every time an if statement is used, the following code is indented to visibly show the reader that it belongs to the previous if statement. Don't get me wrong, if there was no indentation, the code would run perfectly fine, but it wouldn't be as readable if it were using indentation.
+
 ## Comments
+
+Commenting code can explain to the reader, and yourself, what your code is doing or should be doing. If you want to comment in your script, use the semi-colon ```;``` symbol to type a message. If you use ```;``` before a line of code, it will cause problems if your script relies on it.
+
+```
+F1::
+	Loop 8 { ; Loop 8 times to find the colour red.
+		PixelSearch, PX, PY, ClickableArea[1], ClickableArea[2], ClickableArea[3], ClickableArea[4], Colour, ColourVariation, RGB Fast
+		if (ErrorLevel) ; Error
+			Sleep(100, 500) ; Randomly sleep between 1/10 and 1/2 of a second.
+			; SuperDuperCode() This function is not ready yet.
+		}
+		else if (!ErrorLevel) ; No Error
+			break ; Break out of the loop if the colour is found.
+	}
+	return
+```
+
 
 ## Efficient Coding
 
